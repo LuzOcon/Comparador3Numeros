@@ -53,5 +53,11 @@ public class ComparacionNumeros {
         System.out.println(mayor + " " + centro + " " + menor);
         System.out.println(menor + " " + centro + " " + mayor);
 
+        if (mayor == centro && centro == menor){
+            System.out.println("Los tres numeros son iguales");
+        } else if (mayor == centro || centro == menor) {
+            System.out.println("Dos numeros son iguales");
+        } else
+            System.out.println(":)");
     }
 }
